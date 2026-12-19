@@ -1,3 +1,11 @@
+# Ghuraba 0.2.0
+
+- Neuer Start mit Gebetszeiten, Fortschritt, Fokus und Journal. Über das Datum kannst du direkt einen früheren Tag wählen.
+- Kürzere Wege zu Zeitplänen, Tagesrückblick, Wochenzielen, Ghusl, Verlauf und Backup. Das Journal zeigt längere Archive in übersichtlichen Abschnitten.
+- Vor dem Verwerfen bearbeiteter Gedanken und vor dem Löschen von Aufgaben fragt Ghuraba nach.
+- Das bestehende Tresorformat, die Android-App-ID und die Kontoanbindung bleiben erhalten. Neue Kontodaten ersetzen die Gerätekopie erst nach erfolgreicher Entschlüsselung.
+- Vor dem Update ein verschlüsseltes Backup exportieren. Die APK als Update installieren und die vorhandene App behalten. Bei „Sync ausstehend“ über das Pfeilsymbol synchronisieren.
+
 Ghuraba zeigt verfügbare Android-Updates direkt in der App an. In den Einstellungen kannst du auch selbst nach Updates suchen.
 
 Supabase und GitHub sind produktiv verbunden. Kontositzungen bleiben über App-Neustarts erhalten; auf Android kann auch ein Kontotresor mit dem geschützten Geräteschlüssel automatisch geöffnet werden. Die E-Mail-Bestätigung unterstützt den Supabase-Standardlink sowie später eine eigene Code-Vorlage.
