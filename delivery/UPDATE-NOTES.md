@@ -1,3 +1,10 @@
+# Ghuraba 0.2.1
+
+- Tippe auf die Gebetszahl unter „Heute“ oder wähle unter „Gebete“ die Wochenübersicht. Blättere von Montag bis Sonntag durch frühere Wochen. Ein Tipp auf einen Tag öffnet die Tageskarte. Pünktliche, nachgeholte und pausierte Gebete werden getrennt gezählt.
+- Unter „Fokus beginnen“ → „Webfilter“ kannst du den optionalen Familienfilter von Cloudflare für bekannte Pornoseiten auf Android einrichten. Du bestätigst die Änderung des privaten DNS selbst. Ab Android 10 kannst du die Filterwirkung über eine harmlose Testadresse prüfen.
+- Cloudflare erhält mit dem Filter die DNS-Anfragen deines Geräts. Ghuraba speichert keinen Browserverlauf. Der Filter erkennt keine einzelnen Beiträge in sozialen Netzwerken. VPNs und Browser mit eigenem DNS können ihn umgehen.
+- Vor der Aktualisierung ein verschlüsseltes Backup exportieren. Installiere das Update über die bestehende App.
+
 # Ghuraba 0.2.0
 
 - Neuer Start mit Gebetszeiten, Fortschritt, Fokus und Journal. Über das Datum kannst du direkt einen früheren Tag wählen.
