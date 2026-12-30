@@ -1,3 +1,10 @@
+# Ghuraba 0.2.2
+
+- Unter „Mit Konto“ kannst du dein Konto-Passwort per E-Mail zurücksetzen. Kopiere den ungeöffneten Link aus der E-Mail in Ghuraba oder gib den Zahlencode ein. Dein Tresor-Passwort bleibt gleich.
+- Über „Gesperrten Tresor sichern“ kannst du die verschlüsselte Gerätekopie und nach der Anmeldung auch die Kontokopie getrennt exportieren.
+- Öffne deinen Tresor mit dem bisherigen Passwort und richte unter „Einstellungen → Backup & Daten“ einen persönlichen Wiederherstellungsschlüssel ein. Sichere danach ein neues Backup und synchronisiere dein Konto. Ein neuer Schlüssel öffnet keine früher gesperrten Tresore oder älteren Backups.
+- Vor dem manuellen Sperren fragt Ghuraba nach. Die App als Update installieren, die bisherige Installation und ihre Daten behalten.
+
 # Ghuraba 0.2.1
 
 - Tippe auf die Gebetszahl unter „Heute“ oder wähle unter „Gebete“ die Wochenübersicht. Blättere von Montag bis Sonntag durch frühere Wochen. Ein Tipp auf einen Tag öffnet die Tageskarte. Pünktliche, nachgeholte und pausierte Gebete werden getrennt gezählt.

@@ -1,1 +1,1 @@
-ec13e41d75de3a0af94b990f516dd9c208cccab923dc055322ff387528ea7aa3  Ghuraba-0.2.1-build1034.apk
+e79971cab301a9edc4e768ae3ae09df9d1d25c51c7dfd5414351286ab8dda677  Ghuraba-0.2.2-build1035.apk
