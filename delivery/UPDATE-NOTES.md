@@ -1,3 +1,9 @@
+# Ghuraba 0.2.3
+
+- „Tresor-Passwort vergessen?“ prüft, ob du für diesen Tresor einen persönlichen Schlüssel eingerichtet hast. Mit dem passenden GH1-Schlüssel kannst du ein neues Tresor-Passwort festlegen. Öffne den Tresor damit und tippe bei einem Konto auf „Synchronisieren“. Erstelle anschließend ein frisches Backup.
+- Ohne zuvor eingerichteten Schlüssel brauchst du weiterhin dein altes Tresor-Passwort. Sichere über „Gesperrten Tresor sichern“ beide verfügbaren Kopien. Die Wiederherstellung per E-Mail betrifft nur die Kontoanmeldung.
+- Unter „Wie kann ich ohne Schlüssel weitermachen?“ kannst du bei einem gesperrten Kontotresor getrennt auf diesem Gerät weiterschreiben. Ein neuer lokaler Tresor hat einen eigenen Schlüssel und wird nicht synchronisiert. Der bisherige Kontotresor bleibt erhalten.
+
 # Ghuraba 0.2.2
 
 - Unter „Mit Konto“ kannst du dein Konto-Passwort per E-Mail zurücksetzen. Kopiere den ungeöffneten Link aus der E-Mail in Ghuraba oder gib den Zahlencode ein. Dein Tresor-Passwort bleibt gleich.
